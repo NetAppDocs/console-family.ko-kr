@@ -58,7 +58,7 @@ product-family:
     summary: 퍼블릭 클라우드와 프라이빗 데이터 센터를 포함한 모든 리소스를 모니터링하고, 문제를 해결하고, 최적화하세요.
   - title: AI Data Engine
     icon: "./media/icon-tiering.png"
-    url: https://docs.netapp.com/us-en/netapp-aide/index.html
+    url: https://docs.netapp.com/us-en/ai-data-engine/index.html
     tags: all,governance
     summary: 스토리지 최적화 기회를 파악하고, 데이터 라이프사이클 결정을 관리하며, NetApp Console에서 직접 데이터에 대한 조치를
       취할 수 있습니다.
